@@ -25,7 +25,7 @@ reliability 0.15; при `{"price": 1, "lead": 0, "reliability": 0}` выбор 
 
 ## Стек
 
-Python 3.12 · FastAPI · SQLAlchemy 2 · PostgreSQL · Docker · pytest · GitHub Actions
+Python 3.12 · FastAPI · SQLAlchemy 2 · SQLite · pytest · GitHub Actions
 
 ## API
 
@@ -74,6 +74,7 @@ CI: GitHub Actions на каждый push.
 
 ## Roadmap
 
+- PostgreSQL в Docker (compose) — следующий шаг
 - История цен и тренды
 - Уведомления в Telegram при падении цены ниже порога
 - Авторизация и роли (закупщик / руководитель)
